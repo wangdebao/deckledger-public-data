@@ -2,63 +2,63 @@
   "schema": 1,
   "mode": "snapshot",
   "complete": true,
-  "generatedAt": "2026-12-04T11:05:39.306Z",
+  "generatedAt": "2026-12-05T03:40:45.582Z",
   "games": {
     "ygo": {
       "category": 2,
-      "groups": 661,
-      "checkedGroups": 661,
+      "groups": 662,
+      "checkedGroups": 662,
       "cards": 47013,
-      "pricedCards": 46056
+      "pricedCards": 46087
     },
     "mtg": {
       "category": 1,
       "groups": 459,
       "checkedGroups": 459,
-      "cards": 107807,
-      "pricedCards": 104064
+      "cards": 107808,
+      "pricedCards": 104069
     },
     "pokemon": {
       "category": 3,
       "groups": 222,
       "checkedGroups": 222,
       "cards": 28257,
-      "pricedCards": 27833
+      "pricedCards": 27823
     },
     "onepiece": {
       "category": 68,
-      "groups": 90,
-      "checkedGroups": 90,
+      "groups": 92,
+      "checkedGroups": 92,
       "cards": 7569,
-      "pricedCards": 7238
+      "pricedCards": 7240
     },
     "digimon": {
       "category": 63,
       "groups": 108,
       "checkedGroups": 108,
-      "cards": 9600,
-      "pricedCards": 9168
+      "cards": 9602,
+      "pricedCards": 9224
     },
     "dbmasters": {
       "category": 27,
       "groups": 108,
       "checkedGroups": 108,
       "cards": 11837,
-      "pricedCards": 9817
+      "pricedCards": 9815
     },
     "dbfusion": {
       "category": 80,
       "groups": 55,
       "checkedGroups": 55,
       "cards": 4374,
-      "pricedCards": 4202
+      "pricedCards": 4191
     },
     "gundam": {
       "category": 86,
       "groups": 28,
       "checkedGroups": 28,
       "cards": 2201,
-      "pricedCards": 2182
+      "pricedCards": 2181
     },
     "lorcana": {
       "category": 71,
@@ -71,29 +71,29 @@
       "category": 81,
       "groups": 85,
       "checkedGroups": 85,
-      "cards": 7510,
+      "cards": 7518,
       "pricedCards": 7070
     },
     "weiss": {
       "category": 20,
       "groups": 179,
       "checkedGroups": 179,
-      "cards": 31639,
-      "pricedCards": 21165
+      "cards": 31954,
+      "pricedCards": 21200
     },
     "vanguard": {
       "category": 16,
       "groups": 273,
       "checkedGroups": 273,
       "cards": 27013,
-      "pricedCards": 21905
+      "pricedCards": 21914
     },
     "fab": {
       "category": 62,
       "groups": 111,
       "checkedGroups": 111,
       "cards": 10869,
-      "pricedCards": 9124
+      "pricedCards": 9126
     },
     "starwars": {
       "category": 79,
@@ -107,21 +107,21 @@
       "groups": 39,
       "checkedGroups": 39,
       "cards": 5704,
-      "pricedCards": 5512
+      "pricedCards": 5510
     },
     "shadowverse": {
       "category": 73,
       "groups": 55,
       "checkedGroups": 55,
       "cards": 7985,
-      "pricedCards": 6213
+      "pricedCards": 6177
     },
     "hololive": {
       "category": 87,
       "groups": 26,
       "checkedGroups": 26,
       "cards": 2285,
-      "pricedCards": 2203
+      "pricedCards": 2200
     },
     "riftbound": {
       "category": 89,
@@ -189,13 +189,13 @@
     },
     {
       "name": "ygo-11.json",
-      "sha256": "8f4d01facd22d10db47c065764b900f7a3746f9aac8da9ef6aa8ac3b2d1c8e6c",
-      "bytes": 409947
+      "sha256": "a3317d1f192e9ddd70eb04a75c029163d13d2e1bb2447e074f5c31b201687b35",
+      "bytes": 410050
     },
     {
       "name": "ygo-prices.json",
-      "sha256": "0849049fc07c2bf49ad2bc61745dc3abe662100b448e38a3e18a7d19e8258254",
-      "bytes": 2435903
+      "sha256": "d00c8c5fbe937f45f59ac7ddeb694daf6fc8191ec89fd1426e9ec8b2cc5daeb2",
+      "bytes": 2437169
     },
     {
       "name": "mtg-0.json",
@@ -284,8 +284,8 @@
     },
     {
       "name": "mtg-17.json",
-      "sha256": "3e5e7d108c460663006043fc02a232b307ccb76c1f0882b2797761054187cb57",
-      "bytes": 505408
+      "sha256": "a60d6075cbaa34261df3985010095e26dac3269af3aba28c80ed49ed707267a5",
+      "bytes": 505412
     },
     {
       "name": "mtg-18.json",
@@ -329,13 +329,13 @@
     },
     {
       "name": "mtg-26.json",
-      "sha256": "d8494733fcc1119c779b6b82531f1080eb20df0ac01200a704bd08a4c21c71a2",
-      "bytes": 431929
+      "sha256": "c5708a00a9fef7e9172e1005217beb675f35ed15582a037c247ee13c925f820e",
+      "bytes": 432052
     },
     {
       "name": "mtg-prices.json",
-      "sha256": "28f66baa4da9069089ba8d2a4d295c0c34ee175be72b228dbbe57455d4817f2d",
-      "bytes": 5436454
+      "sha256": "ecb649e81cf4d42b15e5a1ed6384fb1ffe047725f417fd506c0d5c10984117b6",
+      "bytes": 5436677
     },
     {
       "name": "pokemon-0.json",
@@ -379,8 +379,8 @@
     },
     {
       "name": "pokemon-prices.json",
-      "sha256": "baad21665211ae547ccc23f289882f96d395da3632cc1d00261bee976186e1da",
-      "bytes": 1683621
+      "sha256": "82455003f11615613f9aecbdf551888b298b31ad9758ececf184c2fc453eb9d8",
+      "bytes": 1683221
     },
     {
       "name": "onepiece-0.json",
@@ -394,8 +394,8 @@
     },
     {
       "name": "onepiece-prices.json",
-      "sha256": "d45d421cf192d04b351c3674b26ae3432ebcbdd0d5dba78008bf7dd36d69ce87",
-      "bytes": 286362
+      "sha256": "03896537a95fbdd6c9ded361030423e7c915a7c6090576114b2803c58b06bace",
+      "bytes": 286441
     },
     {
       "name": "digimon-0.json",
@@ -409,13 +409,13 @@
     },
     {
       "name": "digimon-2.json",
-      "sha256": "64d90f4114782ad9ac270a5bf490be8e0ae32194a454d4807a35ea1585680973",
-      "bytes": 205546
+      "sha256": "f8e0154e5a001f313e73ccf90955b15a6ce25ec36b295426cc4cccd1b678e096",
+      "bytes": 205822
     },
     {
       "name": "digimon-prices.json",
-      "sha256": "1e548f7a85ecea7d6dcdebc9e7707777f7903ac91a0cda2baaad9197ff0340e8",
-      "bytes": 357279
+      "sha256": "9adc1336f6ebcb309030b8616aa6e68ceb22618e0338a5732abc973ebecc3af8",
+      "bytes": 359443
     },
     {
       "name": "dbmasters-0.json",
@@ -434,8 +434,8 @@
     },
     {
       "name": "dbmasters-prices.json",
-      "sha256": "c108206cdc68ceae371629be40cdf757a8bdcf5e4d2ace4616a6f002d36c8bfa",
-      "bytes": 459474
+      "sha256": "2e2b6cf35ca147525f49dfb3a3179af9ede184107980a41b0ac065473a02fa8e",
+      "bytes": 459044
     },
     {
       "name": "dbfusion-0.json",
@@ -449,8 +449,8 @@
     },
     {
       "name": "dbfusion-prices.json",
-      "sha256": "fe8985eb79dae865bd199c566c67a8c9c2416e18dd1f477e94e91ae70d870c21",
-      "bytes": 174689
+      "sha256": "694c5faa32fb3460b4aec97f7dd6975aaf7abf947d4fea7f5f14545b4a7f0a23",
+      "bytes": 174254
     },
     {
       "name": "gundam-0.json",
@@ -459,8 +459,8 @@
     },
     {
       "name": "gundam-prices.json",
-      "sha256": "9813e4ab917f0e2fecc27923cece53b52e001391b9d4229d46e27a6556e85b9d",
-      "bytes": 90093
+      "sha256": "588dfc7fff338f12c18a705639cb9a28ea5401b7f2891937b089daa9f880660d",
+      "bytes": 90064
     },
     {
       "name": "lorcana-0.json",
@@ -469,8 +469,8 @@
     },
     {
       "name": "lorcana-prices.json",
-      "sha256": "3e77efb9321d6e0c3c5b2f94167597ac59cf7fb82e562ab8563bfa4c00f7cd1d",
-      "bytes": 236770
+      "sha256": "6bb0b5f81d3d2d6090321345fb7538f648ec134d632906e58913fb7dbb6cf846",
+      "bytes": 236756
     },
     {
       "name": "union-0.json",
@@ -479,58 +479,58 @@
     },
     {
       "name": "union-1.json",
-      "sha256": "31d4a7d7a5fe4edc146fd4c26f9c11d31b89e20b8b8b518809c8c13e2faff2bf",
-      "bytes": 494413
+      "sha256": "38d2cafd60c4e33e01ff9f7e00f85ec645563856e8a1a6767575cc832a360a37",
+      "bytes": 495455
     },
     {
       "name": "union-prices.json",
-      "sha256": "7f1a60f5f2a3bb2a3a4ced9fb6438f70df0ca8245f6b0a8ce1b78fc014d15036",
-      "bytes": 283596
+      "sha256": "999cbc9be847e58f30afd8dcf06dd92496886fb0e007d31799421d93bf289d3c",
+      "bytes": 283618
     },
     {
       "name": "weiss-0.json",
-      "sha256": "e9fde70fbb689f6e342470a9b4cdd0fc53c4cff705df48a558f4930896d1ac1c",
-      "bytes": 527109
+      "sha256": "e9a2feffb3724a5cf17c04cc2a4e8f4ad0118edc366c62458a6b690289d6c710",
+      "bytes": 526840
     },
     {
       "name": "weiss-1.json",
-      "sha256": "fd29f1dfbfd3ddcce9dbfb9785dc61fb8863b110844c20f20067c5d314e7aaf7",
-      "bytes": 533880
+      "sha256": "7ddc3631fdfd600b7456beb66ce2839a95725051eb9dcb0a8e2b81a3c3341d3d",
+      "bytes": 533681
     },
     {
       "name": "weiss-2.json",
-      "sha256": "ae27b97b4a8a1579646da837fc28eec08d95af0513d2e856576ee969083b3b96",
-      "bytes": 567305
+      "sha256": "13cd36a1924622122da76464cf07b81673eb8723327f36dc0474b749c5233518",
+      "bytes": 566916
     },
     {
       "name": "weiss-3.json",
-      "sha256": "de9c1ea9e9c9bf9878077ad414039c553a8dafad6001c29d622cd3b601eba267",
-      "bytes": 578721
+      "sha256": "4b9a65a813b6ce57c3e5cf0bb943e0a173b6d9a095cdc3d3642e31774382e4e7",
+      "bytes": 577502
     },
     {
       "name": "weiss-4.json",
-      "sha256": "3e07a12a5e0e81cdc9236f8a0fc1d558a6bc26aaafb862ef77d29978d2f98b37",
-      "bytes": 594453
+      "sha256": "1bfd4b512d35c8134389b09040fc7a6431acbbde4694f2feada1e1c297710a00",
+      "bytes": 593700
     },
     {
       "name": "weiss-5.json",
-      "sha256": "281ee058701c0ff1aa2caa4a69fe9f7d963ad789197e38d5e128b9be98a798b9",
-      "bytes": 577857
+      "sha256": "f95c840ab14099b6faac16148e477785753db762db7d68df5a5510af546bbf80",
+      "bytes": 577620
     },
     {
       "name": "weiss-6.json",
-      "sha256": "828d5b40a78ee6babf768b15f5baeb10beca3c414ff7001f0ecc89c462b097f2",
-      "bytes": 584787
+      "sha256": "81454f588f6f1f4eb889951729c3c1dde3da74d5baa97aefed4fb4998e0190e0",
+      "bytes": 584310
     },
     {
       "name": "weiss-7.json",
-      "sha256": "f21227e2d2e7bc57088c82fdb8e4672cb7a7b52ec16ee36bd6c61ce74f175030",
-      "bytes": 532275
+      "sha256": "ca28cbcfb909c0c1479cc9aa05470ae161dd725eda9dba30705fa5f5e9f4c4f9",
+      "bytes": 567991
     },
     {
       "name": "weiss-prices.json",
-      "sha256": "f10d6b65a13b4cf6d5bd1cb39be46bfb6758826f5296a9411daed0ef6118e97b",
-      "bytes": 841410
+      "sha256": "dad8d4b94b6a2d29af714ddfa3f5574fdf335821dce03a56fb33758536d1cfa7",
+      "bytes": 842787
     },
     {
       "name": "vanguard-0.json",
@@ -569,8 +569,8 @@
     },
     {
       "name": "vanguard-prices.json",
-      "sha256": "c955cd13c0130741ea81377959ee650875d7aeb6f3d1e4548d6d3f19757aceeb",
-      "bytes": 872650
+      "sha256": "274ea8ae39e816454092e00666a3e4049c519a189e9484b109d357cfa5dd27c6",
+      "bytes": 873054
     },
     {
       "name": "fab-0.json",
@@ -589,8 +589,8 @@
     },
     {
       "name": "fab-prices.json",
-      "sha256": "6352f68fa8c55059fccc87ac913fda5e2fd18bed0cb8b1ca6001e1ccb24b0f94",
-      "bytes": 619720
+      "sha256": "99dbbc980f0532740ec16617e54a4d57204e9ed397b70ce85e1e2556ddc620cf",
+      "bytes": 619595
     },
     {
       "name": "starwars-0.json",
@@ -609,7 +609,7 @@
     },
     {
       "name": "starwars-prices.json",
-      "sha256": "064330ce378117f13892ec896c0a2f0dfe4af56be27a60bd41a8e5ddf1789e7e",
+      "sha256": "59bfc7ddb23d9b17e442aa81b504b72ec7079a0ae2df8d2582cb8ac048a5bb23",
       "bytes": 400650
     },
     {
@@ -624,8 +624,8 @@
     },
     {
       "name": "ff-prices.json",
-      "sha256": "e774fcb999c58bbdbd65cffdbc8dd43052b2bac27a2eb8e7ca9cebeb585572e5",
-      "bytes": 327489
+      "sha256": "6ee0d8c5cd64aab797c7a3ffa7a8f94c921fa54d89dbb787f34f52236517e6fd",
+      "bytes": 326792
     },
     {
       "name": "shadowverse-0.json",
@@ -639,8 +639,8 @@
     },
     {
       "name": "shadowverse-prices.json",
-      "sha256": "87e892a7df8ff58900ecf6afe7e3cf58404832df96cf0c96dcccaa8ce5367046",
-      "bytes": 248013
+      "sha256": "49b6b85a9b4670ea79cccd3e48f4b3b4ece813ad0da81b21f7c027aa5f76810a",
+      "bytes": 246575
     },
     {
       "name": "hololive-0.json",
@@ -649,8 +649,8 @@
     },
     {
       "name": "hololive-prices.json",
-      "sha256": "7b0eaae72972ea64f93cf7654dbc6f4f7c2eb33be12fa8b0fae6542d052215ae",
-      "bytes": 85506
+      "sha256": "8c368490a3e5d86579eeb9964554ef2c32bc7fdf70abcc9668906a30a8cc3f1b",
+      "bytes": 85395
     },
     {
       "name": "riftbound-0.json",
@@ -659,9 +659,9 @@
     },
     {
       "name": "riftbound-prices.json",
-      "sha256": "e99ae1b7de5c18e22c56670db65cb2787813df4d4dd4a3244d918a3f5f56922d",
-      "bytes": 84153
+      "sha256": "3ab714b0f5cf2019164cab59fd8653febd5396b6359a7f1a5fdc87b1062db383",
+      "bytes": 84131
     }
   ],
-  "finishedAt": "2026-12-04T11:16:12.639Z"
+  "finishedAt": "2026-12-05T03:51:05.097Z"
 }
